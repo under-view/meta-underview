@@ -4,6 +4,11 @@ LICENSE = "MIT"
 inherit populate_sdk
 require glibc.inc
 
+SDK_NAME_PREFIX = ""
+SDK_VERSION = "${DISTRO_VERSION}"
+SDK_NAME = "${SDK_ARCH}-${TUNE_PKGARCH}-${MACHINE}"
+TOOLCHAIN_OUTPUTNAME = "${SDK_NAME}-${SDK_VERSION}"
+
 BINUTILS = "binutils-cross-canadian-${TRANSLATED_TARGET_ARCH}"
 GCC = "gcc-cross-canadian-${TRANSLATED_TARGET_ARCH}"
 GDB = "gdb-cross-canadian-${TRANSLATED_TARGET_ARCH}"

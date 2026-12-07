@@ -29,6 +29,7 @@ HOST_DOC_TOOLS = "\
     "
 
 TOOLCHAIN_HOST_TASK += "\
+    nativesdk-target-env \
     ${HOST_BUILD_TOOLS} \
     ${HOST_GRAPHICS_TOOLS} \
     ${HOST_DOC_TOOLS} \

@@ -1,0 +1,6 @@
+export LIBGL_DRIVERS_PATH="${SDKTARGETSYSROOT}@LIBDIR@/dri"
+VK_DRIVER_FILES="${SDKTARGETSYSROOT}@DATADIR@/vulkan/icd.d/radeon_icd.json"
+VK_DRIVER_FILES="${VK_DRIVER_FILES}:${SDKTARGETSYSROOT}@DATADIR@/vulkan/icd.d/intel_icd.json"
+export VK_DRIVER_FILES="${VK_DRIVER_FILES}:${SDKTARGETSYSROOT}@DATADIR@/vulkan/icd.d/lvp_icd.json"
+export VK_LAYER_PATH="${SDKTARGETSYSROOT}@DATADIR@/vulkan/explicit_layer.d"
+export VK_LOADER_DEBUG="error,warn,info"

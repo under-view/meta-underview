@@ -11,20 +11,27 @@ TOOLCHAIN_OUTPUTNAME = "${SDK_NAME}-${SDK_VERSION}"
 ##############################################
 # Tools needed to cross-compile applications #
 ##############################################
-HOST_BUILD_ESSENTIALS = "\
+
+HOST_BUILD_TOOLS = "\
     nativesdk-make \
     nativesdk-ninja \
     nativesdk-meson \
     "
 
-HOST_GRAPHICS_DEPENDS = "\
+HOST_GRAPHICS_TOOLS = "\
     nativesdk-glslang \
     nativesdk-wayland-tools \
     "
 
+HOST_DOC_TOOLS = "\
+    nativesdk-python3-sphinx \
+    nativesdk-python3-sphinx-rtd-theme \
+    "
+
 TOOLCHAIN_HOST_TASK += "\
-    ${HOST_GRAPHICS_DEPENDS} \
-    ${HOST_BUILD_ESSENTIALS} \
+    ${HOST_BUILD_TOOLS} \
+    ${HOST_GRAPHICS_TOOLS} \
+    ${HOST_DOC_TOOLS} \
     "
 
 ####################################

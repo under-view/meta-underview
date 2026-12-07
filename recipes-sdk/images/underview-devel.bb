@@ -12,6 +12,7 @@ TOOLCHAIN_OUTPUTNAME = "${SDK_NAME}-${SDK_VERSION}"
 # Tools needed to cross-compile applications #
 ##############################################
 HOST_BUILD_ESSENTIALS = "\
+    nativesdk-make \
     nativesdk-ninja \
     nativesdk-meson \
     "

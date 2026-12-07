@@ -7,8 +7,8 @@ LICENSE = "MIT"
 LIC_FILES_CHKSUM = "file://${UNDERVIEW_LAYERDIR}/LICENSE;md5=70b70ccf49847e3d231adfdce462db32"
 
 SRC_URI = "\
-    file://additional-vars.sh \
-    file://graphics.sh \
+    file://compiler-flags.sh \
+    file://vulkan.sh \
     "
 
 PV = "1.0"
@@ -29,15 +29,15 @@ do_install() {
 
     install -d ${env_setup_d}
 
-    install -m 0644 ${S}/additional-vars.sh ${env_setup_d}
-    install -m 0644 ${S}/graphics.sh ${env_setup_d}
+    install -m 0644 ${S}/compiler-flags.sh ${env_setup_d}
+    install -m 0644 ${S}/vulkan.sh ${env_setup_d}
 
-    sed -i ${env_setup_d}/additional-vars.sh \
+    sed -i ${env_setup_d}/compiler-flags.sh \
         -e "s,@LIBDIR@,${sdk_libdir},g" \
         -e "s,@DATADIR@,${sdk_datadir},g" \
         -e "s,@LD_LOADER@,${sdk_ld_loader},g"
 
-    sed -i ${env_setup_d}/graphics.sh \
+    sed -i ${env_setup_d}/vulkan.sh \
         -e "s,@LIBDIR@,${sdk_libdir},g" \
         -e "s,@DATADIR@,${sdk_datadir},g"
 }

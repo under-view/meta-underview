@@ -3,9 +3,11 @@ LICENSE = "MIT"
 
 inherit populate_sdk
 
-SDK_NAME_PREFIX = ""
-SDK_VERSION = "${DISTRO_VERSION}"
-SDK_NAME = "${SDK_ARCH}-${TUNE_PKGARCH}-${MACHINE}"
+SDK_TITLE = "Underview SDK"
+SDK_VERSION = "${@d.getVar('DISTRO_VERSION').replace('snapshot-${DATE}', 'snapshot')}"
+SDK_VERSION[vardepsexclude] = "DATE"
+SDK_NAME_PREFIX = "underview"
+SDK_NAME = "${SDK_ARCH}-${TUNE_PKGARCH}-${SDK_NAME_PREFIX}"
 TOOLCHAIN_OUTPUTNAME = "${SDK_NAME}-${SDK_VERSION}"
 
 ##############################################

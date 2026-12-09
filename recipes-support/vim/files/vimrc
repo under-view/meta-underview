@@ -1,0 +1,4 @@
+syntax enable
+colorscheme default
+set number
+filetype indent on

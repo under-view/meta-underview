@@ -9,7 +9,7 @@ LICENSE = "MIT"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=0e5b6eb08f4519838b944bb8baee0976"
 
 SRC_URI = "git://git@github.com/under-view/${BPN};protocol=https;branch=master"
-SRCREV = "caa8da79e86f3a31d2baab64d87a0418ad0833ac"
+SRCREV ?= "a8b656fb56db428aaab54d117567a38a4a73ceb9"
 
 DEPENDS = ""
 RDEPENDS:${PN} = ""

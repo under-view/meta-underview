@@ -28,6 +28,8 @@ HOST_GRAPHICS_TOOLS = "\
 HOST_DOC_TOOLS = "\
     nativesdk-python3-sphinx \
     nativesdk-python3-sphinx-rtd-theme \
+    nativesdk-python3-breathe \
+    nativesdk-doxygen \
     "
 
 TOOLCHAIN_HOST_TASK += "\

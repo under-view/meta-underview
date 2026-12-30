@@ -29,6 +29,7 @@ HOST_DOC_TOOLS = "\
     nativesdk-python3-sphinx \
     nativesdk-python3-sphinx-rtd-theme \
     nativesdk-python3-breathe \
+    nativesdk-python3-pytest \
     nativesdk-doxygen \
     "
 
